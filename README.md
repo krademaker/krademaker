@@ -1,10 +1,8 @@
-🙋🏻‍♂️ Hello, I am Koen Rademaker, a recent MSc Bioinformatics graduate from VU Amsterdam and currently working as a bioinformatician focusing on spatial transcriptomics in neurodevelopmental disorders at the Wellcome Sanger Institute in Omer Bayraktar's group. Previously, I conducted a MSc thesis project in Oliver Stegle's group (German Cancer Research Center in Heidelberg) in collaboration with Omer Bayraktar's group at Sanger.
+I am Koen, a 1st year PhD in Tim Coorens’ group at EBI in Cambridge (UK), where I will focus on computational analysis of single-cell and spatial mutational data to uncover human development and disease origins. How exactly humans develop is a question that fascinates me, from the scale of cells to evolutionary history.
 
-🧠 My interests lie in computational biology, genetics and cell biology.
+Previously, I completed degrees in bioinformatics and systems biology in the Netherlands (BSc in Nijmegen, MSc in Amsterdam), and graduated with a MSc thesis with co-supervised by Oliver Stegle (DKFZ, Heidelberg) and Omer Bayraktar (Wellcome Sanger, Cambridge).
 
-👨🏻‍💻 I mostly work in Python and R, along with Bash / command-line scripting in HPC environments. I have also been trained in Java and SQL during my BSc, but that has been a while already. Learning Julia is still on my to-do list, but more urgent matters (i.e. fixing package versions in Conda) keep getting in the way.
-
-🌱 I am currently diving deeper into machine learning algorithms as I see many opportunities for research questions in bioinformatics. Learning more about Bayesian statistics and Pythonic implementations is also something I am actively pursuing.
+Following graduation, I continued working as a bioinformatician in the Bayraktar group. Here, I analysed high-throughput single cell and spatially resolved transcriptomics to uncover mechanisms behind neurodevelopment, spinal cord injury and glioblastoma.
 
 📫 Reach me per [e-mail](mailto:koenrademaker@outlook.com), or visit my [LinkedIn](https://www.linkedin.com/in/koen-rademaker/) or [ORCID](https://orcid.org/0000-0003-3059-5183) pages.
 
